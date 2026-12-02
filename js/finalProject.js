@@ -768,6 +768,7 @@ function floatingPosts() {
       postsX[i] = lastX + 250;
   }
 }
+}
 
 function floatingStories() {
   for (let i = 0; i < storiesPhotos.length; i++) {
@@ -778,6 +779,7 @@ function floatingStories() {
       let lastX = Math.max(...storiesX);
       storiesX[i] = lastX + 250;
   }
+}
 }
 
 function floatingSaved() {
