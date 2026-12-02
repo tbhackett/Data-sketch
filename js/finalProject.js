@@ -309,19 +309,10 @@ async function setup(){
   savedVideos[5] = await loadImage('media/saved/saved6.gif')
   savedVideos[6] = await loadImage('media/saved/saved7.gif')
   savedVideos[7] = await loadImage('media/saved/saved8.gif')
-  // savedVideos[8] = await loadImage('media/saved/saved9.gif')
-  // savedVideos[9] = await loadImage('media/saved/saved10.gif')
-  // savedVideos[10] = await loadImage('media/saved/saved11.gif')
-  // savedVideos[11] = await loadImage('media/saved/saved12.gif')
-  // savedVideos[12] = await loadImage('media/saved/saved13.gif')
-  // savedVideos[13] = await loadImage('media/saved/saved14.gif')
-  // savedVideos[14] = await loadImage('media/saved/saved15.gif')
-  // savedVideos[15] = await loadImage('media/saved/saved16.gif')
-  // savedVideos[16] = await loadImage('media/saved/saved17.gif')
-
-
-
-
+  savedVideos[8] = await loadImage('media/saved/saved9.gif')
+  savedVideos[9] = await loadImage('media/saved/saved10.gif')
+  savedVideos[10] = await loadImage('media/saved/saved11.gif')
+  
 
 
 
