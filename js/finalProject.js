@@ -761,26 +761,33 @@ function showPopups() {
 
 function floatingPosts() {
   for (let i = 0; i < postsPhotos.length; i++) {
-    image(postsPhotos[i], postsX[i], height / 2, 130, 235);
-    postsX[i] -= 5;
+    image(postsPhotos[i], postsX[i], height / 2, 130, 235)
+    postsX[i] -= 5
+    if (postsX[i] < -130) {
+      let lastX = Math.max(...postsX);
+      postsX[i] = lastX + 250;
   }
 }
 
 function floatingStories() {
   for (let i = 0; i < storiesPhotos.length; i++) {
-    image(storiesPhotos[i], storiesX[i], height / 2, 130, 235);
-    storiesX[i] -= 5;
+    image(storiesPhotos[i], storiesX[i], height / 2, 130, 235)
+    storiesX[i] -= 5
+
+    if (storiesX[i] < -130) {
+      let lastX = Math.max(...storiesX);
+      storiesX[i] = lastX + 250;
   }
 }
 
 function floatingSaved() {
   for (let i = 0; i < savedVideos.length; i++) {
-    image(savedVideos[i], savedX[i], height / 2, 130, 235);
+    image(savedVideos[i], savedX[i], height / 2, 130, 235)
     savedX[i] -= 5;
 
     if (savedX[i] < -130) {
-      let lastX = Math.max(...savedX);
-      savedX[i] = lastX + 250;
+      let lastX = Math.max(...savedX)
+      savedX[i] = lastX + 250
     }
   }
 }
